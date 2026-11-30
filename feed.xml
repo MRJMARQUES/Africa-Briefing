@@ -12,7 +12,16 @@
     <itunes:image href="https://mrjmarques.github.io/Africa-Briefing/cover.jpg"/>
     <image><url>https://mrjmarques.github.io/Africa-Briefing/cover.jpg</url><title>Africa Daily Briefing</title><link>https://mrjmarques.github.io/Africa-Briefing/</link></image>
     <atom:link href="https://mrjmarques.github.io/Africa-Briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Fri, 27 Nov 2026 09:44:26 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 09:30:00 GMT</lastBuildDate>
+    <item>
+      <title>Africa Briefing - Monday 30 November 2026</title>
+      <description>Ethiopia-Eritrea border fighting, RSF defections in Sudan, Coca-Cola HBC closes CCBA deal, EIB-IDC critical minerals facility, Kenya eCitizen leak claims, and more.</description>
+      <pubDate>Mon, 30 Nov 2026 09:29:58 GMT</pubDate>
+      <guid isPermaLink="false">Africa-Briefing-2026-11-30.mp3</guid>
+      <enclosure url="https://mrjmarques.github.io/Africa-Briefing/Africa-Briefing-2026-11-30.mp3" length="1780941" type="audio/mpeg"/>
+      <itunes:duration>445</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Africa Briefing - Friday 27 November 2026</title>
       <description>Boehly signs Lukoil overseas assets deal with African stakes; Senegal parliament rebukes Faye over budget decree; Planet One commits $933m to Falémé iron ore; Abiy warns Eritrea; DRC summons Ugandan envoy.</description>
