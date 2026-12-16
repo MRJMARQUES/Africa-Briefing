@@ -12,7 +12,16 @@
     <itunes:image href="https://mrjmarques.github.io/Africa-Briefing/cover.jpg"/>
     <image><url>https://mrjmarques.github.io/Africa-Briefing/cover.jpg</url><title>Africa Daily Briefing</title><link>https://mrjmarques.github.io/Africa-Briefing/</link></image>
     <atom:link href="https://mrjmarques.github.io/Africa-Briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 08:56:51 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:09:24 GMT</lastBuildDate>
+    <item>
+      <title>Africa Briefing - Wednesday 16 December 2026</title>
+      <description>G20 closes with Doral Declaration; IMF approves 1.43bn dollar Zambia programme; Exxon nears Rovuma LNG decision; Kenya's ABC Bank in receivership.</description>
+      <pubDate>Wed, 16 Dec 2026 10:09:22 GMT</pubDate>
+      <guid isPermaLink="false">Africa-Briefing-2026-12-16.mp3</guid>
+      <enclosure url="https://mrjmarques.github.io/Africa-Briefing/Africa-Briefing-2026-12-16.mp3" length="1376991" type="audio/mpeg"/>
+      <itunes:duration>457</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Africa Briefing - Monday 14 December 2026</title>
       <description>Pretoria disowns envoy's Doral Accords minerals-and-LNG offer as G20 opens without South Africa; RSF drones hit Khartoum; Uganda pulls air crew from Somalia; Nigeria oil output; Ebola; Sundowns reach Intercontinental final.</description>
