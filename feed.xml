@@ -12,7 +12,16 @@
     <itunes:image href="https://mrjmarques.github.io/Africa-Briefing/cover.jpg"/>
     <image><url>https://mrjmarques.github.io/Africa-Briefing/cover.jpg</url><title>Africa Daily Briefing</title><link>https://mrjmarques.github.io/Africa-Briefing/</link></image>
     <atom:link href="https://mrjmarques.github.io/Africa-Briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 17 Dec 2026 09:28:20 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 09:37:49 GMT</lastBuildDate>
+    <item>
+      <title>Africa Briefing - Friday 18 December 2026</title>
+      <description>South Africa rejects unauthorised US minerals offer; Iran courts the Sahel; court annuls Thiam's PDCI leadership; Nigeria grid collapse and oil benchmark; plus the wider continent.</description>
+      <pubDate>Fri, 18 Dec 2026 09:37:47 GMT</pubDate>
+      <guid isPermaLink="false">Africa-Briefing-2026-12-18.mp3</guid>
+      <enclosure url="https://mrjmarques.github.io/Africa-Briefing/Africa-Briefing-2026-12-18.mp3" length="1538415" type="audio/mpeg"/>
+      <itunes:duration>510</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Africa Briefing - Thursday 17 December 2026</title>
       <description>Tanker sunk off Djibouti; Afreximbank 10bn dollar fuel facility; Chinese majority stake in Nigerian refineries; Zimbabwe lithium ban talks; plus the wider continent.</description>
@@ -542,15 +551,6 @@
       <guid isPermaLink="false">Africa-Briefing-2026-09-08.mp3</guid>
       <enclosure url="https://mrjmarques.github.io/Africa-Briefing/Africa-Briefing-2026-09-08.mp3" length="2332224" type="audio/mpeg"/>
       <itunes:duration>389</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Africa Briefing - Monday 7 September 2026</title>
-      <description>Congo caps cobalt exports; Gulf capital backs African data centres and power; UN promotes the Equal Earth map; plus health, agriculture and trade.</description>
-      <pubDate>Mon, 07 Sep 2026 15:10:30 GMT</pubDate>
-      <guid isPermaLink="false">Africa-Briefing-2026-09-07.mp3</guid>
-      <enclosure url="https://mrjmarques.github.io/Africa-Briefing/Africa-Briefing-2026-09-07.mp3" length="1494288" type="audio/mpeg"/>
-      <itunes:duration>249</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
