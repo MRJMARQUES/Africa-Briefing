@@ -12,7 +12,16 @@
     <itunes:image href="https://mrjmarques.github.io/Africa-Briefing/cover.jpg"/>
     <image><url>https://mrjmarques.github.io/Africa-Briefing/cover.jpg</url><title>Africa Daily Briefing</title><link>https://mrjmarques.github.io/Africa-Briefing/</link></image>
     <atom:link href="https://mrjmarques.github.io/Africa-Briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 21 Dec 2026 09:17:58 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 22:50:31 GMT</lastBuildDate>
+    <item>
+      <title>Africa Briefing - Tuesday 22 December 2026</title>
+      <description>Senegal's 2 billion dollar IMF programme, Nigeria's first floating LNG decision, Ethiopia's Nile claim on Egypt, Zambia's term-limit motion, and the wider continent.</description>
+      <pubDate>Tue, 22 Dec 2026 22:50:25 GMT</pubDate>
+      <guid isPermaLink="false">Africa-Briefing-2026-12-22.mp3</guid>
+      <enclosure url="https://mrjmarques.github.io/Africa-Briefing/Africa-Briefing-2026-12-22.mp3" length="1692165" type="audio/mpeg"/>
+      <itunes:duration>472</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Africa Briefing - Monday 21 December 2026</title>
       <description>Fed freeze squeezes Libya's imports; Congo halts Kamoa-Kakula open-pit tender; IMF unlocks 755m dollars for DRC; US-Africa summit deals; Somali refugee deportations; Kamto barred in Cameroon.</description>
@@ -542,15 +551,6 @@
       <guid isPermaLink="false">Africa-Briefing-2026-09-10.mp3</guid>
       <enclosure url="https://mrjmarques.github.io/Africa-Briefing/Africa-Briefing-2026-09-10.mp3" length="2434989" type="audio/mpeg"/>
       <itunes:duration>406</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Africa Briefing - Wednesday 9 September 2026</title>
-      <description>Dangote's record IPO, Senegal's debt reprofiling, South Africa's contraction, MTN-IHS, critical-mineral export bans and Egypt's sovereign AI factory.</description>
-      <pubDate>Wed, 09 Sep 2026 06:52:18 GMT</pubDate>
-      <guid isPermaLink="false">Africa-Briefing-2026-09-09.mp3</guid>
-      <enclosure url="https://mrjmarques.github.io/Africa-Briefing/Africa-Briefing-2026-09-09.mp3" length="2742336" type="audio/mpeg"/>
-      <itunes:duration>457</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
