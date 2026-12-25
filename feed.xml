@@ -12,7 +12,16 @@
     <itunes:image href="https://mrjmarques.github.io/Africa-Briefing/cover.jpg"/>
     <image><url>https://mrjmarques.github.io/Africa-Briefing/cover.jpg</url><title>Africa Daily Briefing</title><link>https://mrjmarques.github.io/Africa-Briefing/</link></image>
     <atom:link href="https://mrjmarques.github.io/Africa-Briefing/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Thu, 24 Dec 2026 11:58:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 10:06:16 GMT</lastBuildDate>
+    <item>
+      <title>Africa Briefing - Friday 25 December 2026</title>
+      <description>Sudan says RSF crossed from Ethiopia; Burkina Faso village killings; Nigeria's ADC ruling; UN caretaker chief; Haftar succession and Libyan oil; Zimbabwe lithium ban may slip; and the wider continent.</description>
+      <pubDate>Fri, 25 Dec 2026 10:06:14 GMT</pubDate>
+      <guid isPermaLink="false">Africa-Briefing-2026-12-25.mp3</guid>
+      <enclosure url="https://mrjmarques.github.io/Africa-Briefing/Africa-Briefing-2026-12-25.mp3" length="1763469" type="audio/mpeg"/>
+      <itunes:duration>440</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Africa Briefing - Thursday 24 December 2026</title>
       <description>Niger takes the Sahel confederation presidency; UN renews AUSSOM to end-2027; Uganda ruling party leadership reportedly backs Museveni's son for 2031; Sudan says drones from Ethiopia hit Gedaref; plus business, health and the wider continent.</description>
@@ -542,15 +551,6 @@
       <guid isPermaLink="false">Africa-Briefing-2026-09-16.mp3</guid>
       <enclosure url="https://mrjmarques.github.io/Africa-Briefing/Africa-Briefing-2026-09-16.mp3" length="1427781" type="audio/mpeg"/>
       <itunes:duration>476</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Africa Briefing - Tuesday 15 September 2026</title>
-      <description>Full version - Algeria cuts UAE ties; Dangote launches Africa's largest IPO; Solar Industries buys Omnia; MTN Nigeria hits 100m subscribers.</description>
-      <pubDate>Tue, 15 Sep 2026 08:41:53 GMT</pubDate>
-      <guid isPermaLink="false">Africa-Briefing-2026-09-15.mp3</guid>
-      <enclosure url="https://mrjmarques.github.io/Africa-Briefing/Africa-Briefing-2026-09-15.mp3" length="1599693" type="audio/mpeg"/>
-      <itunes:duration>399</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
